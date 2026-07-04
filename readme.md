@@ -1,6 +1,6 @@
 # Logistic Data analysis - take home exercise
-** candidate ** : Biscardi Lorenzo
-** role ** : Junior Data Analyst
+** candidate **: Biscardi Lorenzo
+** role **: Junior Data Analyst
 
 ## doing an analysis on a sample shiplog database
 
