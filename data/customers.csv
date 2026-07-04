@@ -1,0 +1,13 @@
+customer_id,customer_name,country,customer_segment
+1,Nordic Textiles AB,Sweden,Key Account
+2,Atlantic Furniture Co,Portugal,Standard
+3,Atlantic Furniture Co.,Portugal,Standard
+4,Sunrise Apparel Ltd,UK,Key Account
+5,Delta Manufacturing,Germany,Standard
+6,Green Valley Foods,Netherlands,SME
+7,Pinnacle Electronics,Italy,Key Account
+8,Mediterraneo Ceramiche,Italy,Standard
+9,Far East Trading Co,China,Standard
+10,Coastal Imports,,SME
+11,Riverstone Logistics Partners,Spain,SME
+12,Pinnacle Electronics ,Italy,Key Account

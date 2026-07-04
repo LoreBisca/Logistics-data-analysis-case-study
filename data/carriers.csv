@@ -1,0 +1,10 @@
+carrier_id,carrier_name,mode
+1,MSC,Sea
+2,Maersk,Sea
+3,Maersk Line,Sea
+4,Lufthansa Cargo,Air
+5,Emirates SkyCargo,Air
+6,DHL Global Forwarding,Road
+7,CMA CGM,Sea
+8,,Road
+9,Cosco Shipping,Sea
